@@ -1,0 +1,33 @@
+/* // components/BoxSelection.css */
+.box-selection h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.boxes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.box-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.box-card:hover {
+  transform: translateY(-5px);
+}
+
+.box-card h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.cooldown-info {
+  margin-top: 10px;
+}

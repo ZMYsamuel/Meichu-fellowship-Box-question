@@ -1,0 +1,103 @@
+/* // components/Quiz.css */
+.quiz-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.quiz-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.question {
+  font-size: 18px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option:hover {
+  background-color: #f1f1f1;
+}
+
+.option.selected {
+  background-color: #e3f2fd;
+  border-color: #2196f3;
+}
+
+.option.correct {
+  background-color: #e8f5e9;
+  border-color: #4caf50;
+}
+
+.option.incorrect {
+  background-color: #ffebee;
+  border-color: #f44336;
+}
+
+.option-letter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #eee;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+.option.selected .option-letter,
+.option.correct .option-letter,
+.option.incorrect .option-letter {
+  color: white;
+}
+
+.option.selected .option-letter {
+  background-color: #2196f3;
+}
+
+.option.correct .option-letter {
+  background-color: #4caf50;
+}
+
+.option.incorrect .option-letter {
+  background-color: #f44336;
+}
+
+.explanation {
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #4caf50;
+  margin-top: 10px;
+}
+
+.explanation h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.quiz-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
